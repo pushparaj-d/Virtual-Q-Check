@@ -2,7 +2,7 @@ const { chromium } = require("playwright");
 
 const URL = "https://sabarimalaonline.org/#/darshan";
 const TARGET_DATE = "2026-12-22";
-const TARGET_ROUTE = "Pamba - Marakkoottam - 4 Kms";
+const TARGET_ROUTE = "Erumely - Kalaketti Traditional Path - 46 Kms";
 
 async function sendTelegram(message) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
